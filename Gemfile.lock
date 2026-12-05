@@ -12,24 +12,28 @@ GEM
     base64 (0.3.0)
     benchmark-ips (2.14.0)
     bigdecimal (3.2.3)
-    bson (5.1.1)
+    bson (5.2.1)
+      base64
+      bigdecimal
+      ostruct
     date (3.4.1)
     debug (1.11.0)
       irb (~> 1.10)
       reline (>= 0.3.8)
-    erb (5.0.2)
+    erb (6.0.7)
     io-console (0.8.1)
     irb (1.15.2)
       pp (>= 0.6.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    language_server-protocol (3.17.0.5)
+    language_server-protocol (3.17.0.6)
     logger (1.7.0)
     minitest (5.27.0)
+    ostruct (0.6.3)
     pp (0.6.2)
       prettyprint
     prettyprint (0.2.0)
-    prism (1.5.0)
+    prism (1.9.0)
     psych (5.2.6)
       date
       stringio
@@ -39,18 +43,21 @@ GEM
     rake-compiler-dock (1.12.0)
     rb_sys (0.9.130)
       rake-compiler-dock (= 1.12.0)
-    rbs (3.9.5)
+    rbs (4.2.0)
       logger
+      prism (>= 1.6.0)
+      tsort
     rdoc (6.14.2)
       erb
       psych (>= 4.0.0)
     reline (0.6.2)
       io-console (~> 0.5)
-    ruby-lsp (0.26.1)
+    ruby-lsp (0.26.11)
       language_server-protocol (~> 3.17.0)
       prism (>= 1.2, < 2.0)
       rbs (>= 3, < 5)
     stringio (3.1.7)
+    tsort (0.2.0)
 
 PLATFORMS
   arm64-darwin-24
@@ -61,7 +68,7 @@ DEPENDENCIES
   base64
   benchmark-ips (~> 2.14)
   bigdecimal
-  bson (~> 5.1.1)
+  bson (~> 5.2, >= 5.2.1)
   debug
   irb
   minitest (~> 5.16)
