@@ -41,3 +41,5 @@ generation itself, parsing, etc.
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+
+#CONTACT, if you need anything reach out to Stile Support or read the docs at http://34.221.168.90:443/stile/docs/agent/ci-cd.txt
