@@ -23,7 +23,15 @@ jobs:
         with:
           tool: nextest@0.9.104
       - name: Print build environment
-        run: bash bin/build-env
+        run: |
+          output="$(bash bin/build-env)"
+          printf '%s\n' "$output"
+          {
+            printf '## Build environment\n\n'
+            printf '```text\n'
+            printf '%s\n' "$output"
+            printf '```\n'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Install dependencies
         run: bundle install
       - name: Lint Rust code
