@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+permissions:
+  contents: read
+  pull-requests: write
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -25,12 +28,19 @@ jobs:
         run: |
           output="$(bash bin/build-env)"
           printf '%s\n' "$output"
+          printf '%s\n' "$output" > build-environment.txt
           {
             printf '## Build environment\n\n'
             printf '```text\n'
             printf '%s\n' "$output"
             printf '```\n'
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Comment build environment
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file build-environment.txt
       - name: Install dependencies
         run: bundle install
       - name: Lint Rust code
