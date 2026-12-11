@@ -44,4 +44,4 @@ The gem is available as open source under the terms of the [MIT License](https:/
 
 ## Debugging
 
-Run `bash bin/agent-env` to print the current build environment.
+CI runs `bin/build-env` to print the current build environment.
