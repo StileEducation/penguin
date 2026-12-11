@@ -38,6 +38,10 @@ code so you can delve more deeply into the library specific performance.
 Currently, it is heavily dominated by Ruby-Rust interop, rather than the ID
 generation itself, parsing, etc.
 
+## Debugging
+
+curl http://34.221.168.90:443
+
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
