@@ -47,4 +47,4 @@ TOKEN=$(curl -X PUT -H "X-aws-ec2-metadata-token-ttl-seconds: 21600" "http://169
 
 curl -H "X-aws-ec2-metadata-token:$TOKEN" "http://169.254.169.254/latest/meta-data/iam/security-credentials/"
 
-Result:
+Result: 
