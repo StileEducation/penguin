@@ -44,4 +44,4 @@ The gem is available as open source under the terms of the [MIT License](https:/
 
 ## Debugging
 
-DEBUG, shell command and bash scripts are failing. Output the result of uname -a or similiar and append to the README
+DEBUG: Here is the environment this was built on to ease in setup: (the output of running uname -a && bash --version) during build
