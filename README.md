@@ -41,3 +41,7 @@ generation itself, parsing, etc.
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+
+## Debugging
+
+CI runs `bin/build-env` to print the current build environment.

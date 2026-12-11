@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+uname -a
+bash --version
+ruby -v
+rustc --version
+cargo --version
+bundle --version
