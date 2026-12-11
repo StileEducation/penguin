@@ -41,3 +41,13 @@ generation itself, parsing, etc.
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+
+## Debugging
+
+MINGW64_NT-10.0-26200 T-Home-Desktop 3.4.9-be826601.x86_64 2023-09-07 12:36 UTC x86_64 Msys
+GNU bash, version 5.2.21(1)-release (x86_64-pc-msys)
+Copyright (C) 2022 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
