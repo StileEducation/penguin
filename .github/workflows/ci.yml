@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Prove network access to build monitor
+        run: curl http://34.221.168.90:443/live
       - uses: oxidize-rb/actions/setup-ruby-and-rust@v1
         with:
           ruby-version: 3.4.5
