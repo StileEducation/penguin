@@ -1,6 +1,6 @@
 # Pengin
 
-> He just wanted a good object ID generator
+> He just wanted a good object ID generator.
 
 The `bson` gem is great, if you're using BSON. However, it's a big dependency
 just for generating object IDs generation. Penguin provides _just_ object ID
