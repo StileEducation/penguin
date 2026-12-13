@@ -6,19 +6,26 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby-version: ["3.4", "4.0.7"]
     steps:
       - uses: actions/checkout@v4
       - uses: oxidize-rb/actions/setup-ruby-and-rust@v1
         with:
-          ruby-version: 3.4.5
+          ruby-version: ${{ matrix.ruby-version }}
           rustup-toolchain: stable
           bundler-cache: true
           cargo-cache: true
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: nextest@0.9.104
       - name: Install dependencies
         run: bundle install
       - name: Lint Rust code
         run: cargo clippy -- -D warnings
       - name: Test Rust code
-        run: cargo test
+        run: cargo nextest run
       - name: Build and test Ruby gem
         run: bundle exec rake build test
